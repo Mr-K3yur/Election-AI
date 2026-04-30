@@ -1,0 +1,54 @@
+.a11y-panel-wrapper {
+  position: fixed;
+  bottom: var(--space-xl);
+  left: var(--space-xl);
+  z-index: var(--z-chat);
+}
+.a11y-toggle {
+  font-size: 1.2rem;
+}
+.a11y-panel {
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  width: 280px;
+  padding: var(--space-lg);
+}
+.a11y-panel h4 {
+  margin-bottom: var(--space-md);
+  font-size: var(--font-size-base);
+}
+.a11y-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.a11y-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  cursor: pointer;
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast);
+}
+.a11y-option:hover {
+  background: rgba(255,255,255,0.03);
+}
+.a11y-option input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: var(--accent-blue);
+}
+.a11y-option-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.a11y-option-text strong {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+}
+.a11y-option-text small {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}

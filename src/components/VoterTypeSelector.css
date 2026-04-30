@@ -1,0 +1,78 @@
+.voter-selector {
+  margin-bottom: var(--space-2xl);
+}
+.voter-selector h3 {
+  margin-bottom: var(--space-xs);
+}
+.voter-selector-desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+}
+.voter-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+.voter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  font-family: var(--font-family);
+  color: var(--text-secondary);
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+.voter-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  padding: 2px;
+  background: linear-gradient(135deg, transparent 30%, var(--card-accent, var(--accent-blue)));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+.voter-card:hover::before,
+.voter-card.selected::before {
+  opacity: 1;
+}
+.voter-card:hover {
+  transform: translateY(-4px);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-lg);
+}
+.voter-card.selected {
+  background: var(--bg-card-hover);
+  border-color: var(--card-accent, var(--accent-blue));
+  box-shadow: 0 0 20px rgba(99,102,241,0.15);
+}
+.voter-card-icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-xs);
+}
+.voter-card-title {
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+}
+.voter-card-desc {
+  font-size: var(--font-size-xs);
+  line-height: 1.5;
+}
+.clear-filter {
+  margin-top: var(--space-md);
+  font-size: var(--font-size-sm);
+}

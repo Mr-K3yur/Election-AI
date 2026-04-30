@@ -1,0 +1,14 @@
+.wizard-page {
+  padding: var(--space-2xl) var(--space-lg);
+  max-width: 1100px;
+}
+.wizard-intro {
+  margin-bottom: var(--space-2xl);
+}
+.wizard-intro h1 {
+  margin-bottom: var(--space-sm);
+}
+.wizard-intro p {
+  font-size: var(--font-size-lg);
+  max-width: 600px;
+}
